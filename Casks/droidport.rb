@@ -1,6 +1,6 @@
 cask "droidport" do
-  version "1.5.5"
-  sha256 "ee96cb8033c7ca36e94b8f4ebb770705b1f56ef599c70a8b0fd82c5d86205520"
+  version "1.5.6"
+  sha256 "fb87dd512b3998135555c4327c09647253e84efa01ea9d908dfd542a98e6fde0"
 
   url "https://droidport.app/DroidPort-#{version}.dmg"
   name "DroidPort"
