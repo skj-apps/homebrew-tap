@@ -1,6 +1,6 @@
 cask "gesturecraft" do
-  version "1.1.2"
-  sha256 "5781b67c83326ed932430d14e3864a14680a7d58cfacd1f0841163dad8181b2a"
+  version "1.1.3"
+  sha256 "011c271c4290d054904e8649a46376aef066f092c5ca9c68c391592bc7b9dbed"
 
   url "https://dl.gesturecraft.app/GestureCraft-#{version}.dmg"
   name "GestureCraft"
