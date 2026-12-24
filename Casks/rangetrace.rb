@@ -1,6 +1,6 @@
 cask "rangetrace" do
-  version "1.1.2"
-  sha256 "5d65d72042130ceb7682ec233a5a0b0f29b01ce2e816ee90e6dfa3a5024a4518"
+  version "1.1.3"
+  sha256 "3dab7692c74e92dc620d851dec8740672468189dba030ed0672a8a09703ff0fd"
 
   url "https://rangetrace.app/releases/RangeTrace-#{version}.dmg"
   name "RangeTrace"
