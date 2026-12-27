@@ -1,6 +1,6 @@
 cask "uninstallguard" do
-  version "1.1.2"
-  sha256 "35548ce376477df40c19cf12affb4ebdf9b6eec29a9ed32da3994d063716383d"
+  version "1.1.3"
+  sha256 "8f9867cdc73e9634633b9ad18354d3045ed8dc0d2ed99f89b564c486f31b8b7b"
 
   url "https://uninstallguard.app/UninstallGuard-#{version}.dmg"
   name "UninstallGuard"
