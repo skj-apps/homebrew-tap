@@ -1,6 +1,6 @@
 cask "tuneright" do
-  version "1.1.1"
-  sha256 "e36243c385f7a3d9dddc6c6734569917339ed7e3bddba0112746d32406d80895"
+  version "1.1.2"
+  sha256 "5b3a12df304e6a161a95ce27554d3ebe4feefac85e58638d04d796bacc046468"
 
   url "https://dl.tuneright.app/TuneRight-#{version}.dmg"
   name "TuneRight"
