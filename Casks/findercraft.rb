@@ -1,6 +1,6 @@
 cask "findercraft" do
-  version "1.1.3"
-  sha256 "6e553626257ea5adad8f416253a1f6fe708649dcd92cbdbec68567b31b7ea0f7"
+  version "1.1.4"
+  sha256 "1801168e3c4bbd949674d3c394135cbde136a56e410df05e34dbc2ef3e86ba7f"
 
   url "https://findercraft.app/FinderCraft-#{version}.dmg"
   name "FinderCraft"
