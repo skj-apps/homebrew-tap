@@ -1,6 +1,6 @@
 cask "dockapp" do
-  version "1.1.3"
-  sha256 "b456faa9e50fdc84e4d2e8819b0ea84b46f33577643e364cc6dd1c00c1ea7987"
+  version "1.1.4"
+  sha256 "31c4d443e9ccb2cd1550e54b97140b9eae62c7a660973d16f963054895b6e005"
 
   url "https://dl.dockapp.app/DockApp-#{version}.dmg"
   name "DockApp"
