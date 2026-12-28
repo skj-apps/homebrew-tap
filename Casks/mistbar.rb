@@ -1,6 +1,6 @@
 cask "mistbar" do
-  version "1.1.6"
-  sha256 "1d447cc1defbf8ac67e6839274f8e7c4081f118727c1fc467ce5fa7ea964fd4a"
+  version "1.1.7"
+  sha256 "968337fa004aa7e8cc90af13414357dfb9acf716cba97376cdffc9b08cb216fd"
 
   url "https://dl.mistbar.app/MistBar-#{version}.dmg"
   name "MistBar"
