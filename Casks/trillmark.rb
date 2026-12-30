@@ -1,6 +1,6 @@
 cask "trillmark" do
-  version "1.1.4"
-  sha256 "b23b51a305c4a559bb78b2f5255e60d7ec315734e798efe475592d8b8b297bc0"
+  version "1.1.5"
+  sha256 "e92226a91c578bc35ba2f1a08410b3ec35af11067269a1b3c162c132f07596ad"
 
   url "https://dl.trillmark.app/TrillMark-#{version}.dmg"
   name "TrillMark"
